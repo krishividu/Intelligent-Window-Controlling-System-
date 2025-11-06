@@ -1,4 +1,4 @@
-# Intelligent-Window-Controlling-System-
+# Intelligent-Window-Controlling-System
 
 During the 21st century the global surface temperature has increased dramatically as a result of 
 that, Air conditioners are often used to improve thermal comfort and indoor air quality. In both 
